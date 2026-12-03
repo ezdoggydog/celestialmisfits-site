@@ -1,97 +1,152 @@
 {
-  "updated": "2026-10-22",
-  "page": "https://celestialmisfits.com/week",
-  "weeks": [
+ "updated": "2026-12-03",
+ "page": "https://celestialmisfits.com/week",
+ "weeks": [
+  {
+   "id": "2026-11-27",
+   "dates": "Nov 27 – Dec 3, 2026",
+   "title": "Save a base and move it, a walkable map of the island, and new skins",
+   "headline": "You can now save one base and put it back somewhere else. There's also a 3D map of the whole server you can walk around in your browser.",
+   "sections": [
     {
-      "id": "2026-10-16",
-      "dates": "Oct 16 – 22, 2026",
-      "title": "Halloween wipe, the Dark Side, and a rocket called Kamikaze",
-      "headline": "Fresh Halloween wipe on Oct 22, a new name for our raid server, and a vehicle shop with almost everything in it.",
-      "sections": [
-        {
-          "name": "New",
-          "items": [
-            [
-              "Halloween wipe (Oct 22)",
-              "Same map, fresh start. Halloween runs through Oct 31: earn Ectoplasm with /ecto."
-            ],
-            [
-              "Rust's own Halloween, too",
-              "Live until Nov 5 on top of ours: Candy Hunts every couple of in-game days, build-your-own Frankenstein pets from scarecrow and mummy parts, and rifts that lead to a haunted dungeon. Enter if you dare."
-            ],
-            [
-              "The Dark Side",
-              "Our raid server has a new name, banner and icon. Rusty Pranks is retired."
-            ],
-            [
-              "Chat across both servers",
-              "Global chat now reaches both Misfits and the Dark Side, tagged with the server it came from. Team and clan chat across servers are next (only your own teammates will see them)."
-            ],
-            [
-              "Vehicle shop: 170+ vehicles",
-              "Karuza's whole lineup is in /vb (or /vehicle): cars, copters, trucks, karts, a flying broom, the Spookopter, a rocket chair... Your vehicle arrives as an item that may look like a box, or even a coffin. Place it, or use Spawn in My Vehicles."
-            ],
-            [
-              "The Kamikaze",
-              "A homemade rocket with a cockpit. It flies once. It can't hurt other players or bases, and Grimwood Mutual is still investigating."
-            ],
-            [
-              "Exploding cows",
-              "The CattlePult's cow now goes off like C4 when it lands. No refunds."
-            ],
-            [
-              "Special Delivery Special",
-              "A bolt-action rifle that sends a C4 from your inventory with every shot. 8 seconds between C4 shots."
-            ],
-            [
-              "Ageless livestock",
-              "/lm ageless keep stops an adult from dying of old age; /lm ageless keep herd does your whole herd, up to your limit. /lm young keep keeps calves small."
-            ],
-            [
-              "What's new, in game",
-              "Type /news (or /changelog) for this page right inside Rust, plus a THIS WEEK tab in /info. You'll get a heads-up when a new week is posted."
-            ]
-          ]
-        },
-        {
-          "name": "Better",
-          "items": [
-            [
-              "Smoother server",
-              "A week of tuning: the main server now runs at about 60 FPS where it used to sit in the 40s."
-            ],
-            [
-              "Shop messages you can see",
-              "Every vehicle shop action (bought, not enough scrap, recalled, picked up) now pops up as a banner on screen."
-            ],
-            [
-              "Stacks, the same on both servers",
-              "Resources, ammo, food, meds, explosives and deployables stack 1,000 times higher than normal Rust (scrap to 1,000,000). Guns, armor, clothes and tools no longer stack: one per slot, so skins, attachments and condition stay intact."
-            ]
-          ]
-        },
-        {
-          "name": "Coming soon",
-          "items": [
-            [
-              "Hall of Titles",
-              "Raider titles by difficulty (Doorknocker to Nightmare Raider) and the Banzai titles for Kamikaze pilots, with a page showing who holds what."
-            ],
-            [
-              "Raids that count at home",
-              "Raids finished on the Dark Side will pay RP and earn titles on Misfits."
-            ],
-            [
-              "Skywriting",
-              "Planes that leave smoke trails in the sky."
-            ],
-            [
-              "The Colony",
-              "An alien world. No air, low gravity, very funny ways to arrive. In the works; not this wipe."
-            ]
-          ]
-        }
+     "name": "New",
+     "items": [
+      [
+       "Save a base and move it",
+       "/savebase <name> saves the base you're looking at — look at a wall or foundation, and you need to be authed on its tool cupboard. /restorebase <name> puts it back wherever you're looking. /mybase shows what you've got. It MOVES a base rather than copying it, so the original has to come down first, and containers come back empty."
+      ],
+      [
+       "Put it back if you place it wrong",
+       "/undobase takes the last base you placed away again and gives you the placement back. If you've already put things in its boxes it'll warn you before destroying anything."
+      ],
+      [
+       "A walkable 3D map of the island",
+       "celestialmisfits.com/map.html — the whole server, in your browser, no download. Have a look around before you pick a build spot."
+      ],
+      [
+       "New backpack and hat skins",
+       "Two Clan Little backpacks, the crest one and the full coat of arms, both on the Morton Rigg tartan. Plus the Misfits Noob Cap and the Large Misfits Backpack. Find them in the skin box."
       ]
+     ]
+    },
+    {
+     "name": "Better",
+     "items": [
+      [
+       "/ticket works now",
+       "It was always /tickets. Both do the same thing."
+      ],
+      [
+       "Two commands that were never written down",
+       "/key (your locks, who can open what, and auto-closing doors) and /tickets have both been live for weeks and were missing from the guide. They're in it now — /commands, or celestialmisfits.com/guide.html."
+      ],
+      [
+       "Locks all answer to one place",
+       "Doors, hatches, boxes and vehicles now all go through the same system. If something won't open when it should, say so in a ticket — there's one place to look now instead of three."
+      ]
+     ]
+    },
+    {
+     "name": "Coming soon",
+     "items": [
+      [
+       "Grimwood town",
+       "A proper town is being built: shops, a square, apartments and townhomes. The plan is to LEASE the units and the homes to players rather than hand them out."
+      ]
+     ]
     }
-  ]
+   ]
+  },
+  {
+   "id": "2026-10-16",
+   "dates": "Oct 16 – 22, 2026",
+   "title": "Halloween wipe, the Dark Side, and a rocket called Kamikaze",
+   "headline": "Fresh Halloween wipe on Oct 22, a new name for our raid server, and a vehicle shop with almost everything in it.",
+   "sections": [
+    {
+     "name": "New",
+     "items": [
+      [
+       "Halloween wipe (Oct 22)",
+       "Same map, fresh start. Halloween runs through Oct 31: earn Ectoplasm with /ecto."
+      ],
+      [
+       "Rust's own Halloween, too",
+       "Live until Nov 5 on top of ours: Candy Hunts every couple of in-game days, build-your-own Frankenstein pets from scarecrow and mummy parts, and rifts that lead to a haunted dungeon. Enter if you dare."
+      ],
+      [
+       "The Dark Side",
+       "Our raid server has a new name, banner and icon. Rusty Pranks is retired."
+      ],
+      [
+       "Chat across both servers",
+       "Global chat now reaches both Misfits and the Dark Side, tagged with the server it came from. Team and clan chat across servers are next (only your own teammates will see them)."
+      ],
+      [
+       "Vehicle shop: 170+ vehicles",
+       "Karuza's whole lineup is in /vb (or /vehicle): cars, copters, trucks, karts, a flying broom, the Spookopter, a rocket chair... Your vehicle arrives as an item that may look like a box, or even a coffin. Place it, or use Spawn in My Vehicles."
+      ],
+      [
+       "The Kamikaze",
+       "A homemade rocket with a cockpit. It flies once. It can't hurt other players or bases, and Grimwood Mutual is still investigating."
+      ],
+      [
+       "Exploding cows",
+       "The CattlePult's cow now goes off like C4 when it lands. No refunds."
+      ],
+      [
+       "Special Delivery Special",
+       "A bolt-action rifle that sends a C4 from your inventory with every shot. 8 seconds between C4 shots."
+      ],
+      [
+       "Ageless livestock",
+       "/lm ageless keep stops an adult from dying of old age; /lm ageless keep herd does your whole herd, up to your limit. /lm young keep keeps calves small."
+      ],
+      [
+       "What's new, in game",
+       "Type /news (or /changelog) for this page right inside Rust, plus a THIS WEEK tab in /info. You'll get a heads-up when a new week is posted."
+      ]
+     ]
+    },
+    {
+     "name": "Better",
+     "items": [
+      [
+       "Smoother server",
+       "A week of tuning: the main server now runs at about 60 FPS where it used to sit in the 40s."
+      ],
+      [
+       "Shop messages you can see",
+       "Every vehicle shop action (bought, not enough scrap, recalled, picked up) now pops up as a banner on screen."
+      ],
+      [
+       "Stacks, the same on both servers",
+       "Resources, ammo, food, meds, explosives and deployables stack 1,000 times higher than normal Rust (scrap to 1,000,000). Guns, armor, clothes and tools no longer stack: one per slot, so skins, attachments and condition stay intact."
+      ]
+     ]
+    },
+    {
+     "name": "Coming soon",
+     "items": [
+      [
+       "Hall of Titles",
+       "Raider titles by difficulty (Doorknocker to Nightmare Raider) and the Banzai titles for Kamikaze pilots, with a page showing who holds what."
+      ],
+      [
+       "Raids that count at home",
+       "Raids finished on the Dark Side will pay RP and earn titles on Misfits."
+      ],
+      [
+       "Skywriting",
+       "Planes that leave smoke trails in the sky."
+      ],
+      [
+       "The Colony",
+       "An alien world. No air, low gravity, very funny ways to arrive. In the works; not this wipe."
+      ]
+     ]
+    }
+   ]
+  }
+ ]
 }
