@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-23",
+  "updated": "2026-12-03",
   "page": "https://celestialmisfits.com/guide.html",
   "topics": [
     {
@@ -45,6 +45,38 @@
         [
           "/difficulty credit",
           "Your summon credit and payback rate"
+        ],
+        [
+          "/tickets",
+          "Open a ticket for an admin — a bug, a question, something stuck. Also /ticket."
+        ],
+        [
+          "/key",
+          "Your keyring: lock codes, who can open what, and auto-closing doors. Also /keyring, /locker or /ac."
+        ]
+      ]
+    },
+    {
+      "id": "bases",
+      "title": "Saving and moving a base",
+      "blurb": "Save one base and put it back somewhere else. It MOVES a base rather than copying it, so the original has to come down before you can place it.",
+      "tag": "",
+      "cmds": [
+        [
+          "/savebase <name>",
+          "Save the base you are looking at. Look at a wall or foundation, not a door or a box, and you must be authorised on its tool cupboard. You can keep one saved base; /savebase <name> confirm saves over it."
+        ],
+        [
+          "/restorebase <name>",
+          "Put your saved base where you are looking. The original has to be gone first, the spot has to be clear of other people's building privilege, and it cannot be near a monument. Containers come back empty."
+        ],
+        [
+          "/undobase",
+          "Take the last base you placed away again and get the placement back. If anything has been put in its boxes it will say so first — /undobase confirm goes ahead and destroys the contents."
+        ],
+        [
+          "/mybase",
+          "What you have saved, how long ago, and how many placements are left."
         ]
       ]
     },
