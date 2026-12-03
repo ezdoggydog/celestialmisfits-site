@@ -23,6 +23,10 @@
       "blurb": "The server panel has the welcome, the current season, the wipe countdown and your mail.",
       "cmds": [
         [
+          "/commands",
+          "The whole command list, in game. Also /cmds — same as celestialmisfits.com/guide.html"
+        ],
+        [
           "/info",
           "Open the server panel (also /help or /zp)"
         ],
@@ -53,6 +57,10 @@
         [
           "/key",
           "Your keyring: lock codes, who can open what, and auto-closing doors. Also /keyring, /locker or /ac."
+        ],
+        [
+          "Bo, <your question>",
+          "Ask Beauregarde something in chat — Bo, how do I save a base? He answers from the commands on this page and what's new this week. For 45 seconds afterwards you can drop the 'Bo,' if your line ends in a question mark."
         ]
       ]
     },
