@@ -1,0 +1,62 @@
+{
+  "_comment": [
+    "THE SHOP. Read by shop.html — add a product here, never in the HTML.",
+    "",
+    "store:    the Fourthwall storefront. null until MoonDoggy has set it up;",
+    "          while it is null the page says 'opening soon' instead of pretending.",
+    "",
+    "Each product: url is the Fourthwall product link. null means 'designed but not",
+    "listed yet', and the card shows it greyed with no buy button. That is deliberate —",
+    "a dead buy button is worse than an honest 'coming'.",
+    "",
+    "art:      the design as it appears on the shirt, for the card preview.",
+    "ready:    true once a 300-DPI print file exists. See notes below.",
+    "",
+    "PRINT FILES. Fourthwall wants roughly 4500x5400px at 300 DPI for a full front",
+    "print, on a transparent PNG. Most of our art is web-sized and will NOT hold up:",
+    "motto_seal is 640x640 (about 2 inches printed) and logo_banner_hires is 1984x992.",
+    "Both need re-rendering large before anything goes on a garment."
+  ],
+
+  "store": null,
+  "tagline": "Wear it. Nobody out there knows what it means, and that is the point.",
+
+  "products": [
+    {
+      "id": "seal",
+      "name": "Where Common Sense Goes To Die",
+      "kind": "T-shirt · front print",
+      "blurb": "The server motto, as a cast-iron seal. A brain in a lightbulb, a headstone for common sense, and a medal for the opposite. Reads as a crest from across a room and as a joke up close.",
+      "art": "img/motto_seal.jpg",
+      "ready": false,
+      "url": null
+    },
+    {
+      "id": "wordmark",
+      "name": "Celestial Misfits",
+      "kind": "T-shirt · back print",
+      "blurb": "The wordmark and the gold crescent on a field of stars. Wide, so it wants the back of the shirt, with the small seal on the front left chest.",
+      "art": "img/logo_banner_hires.png",
+      "ready": false,
+      "url": null
+    },
+    {
+      "id": "grimwood-motors",
+      "name": "Grimwood Motors",
+      "kind": "T-shirt · front print",
+      "blurb": "The dealership wordmark, straight off the sign in Grimwood. An in-joke for anyone who has been there and an honest-looking old car dealer's shirt for anyone who has not.",
+      "art": null,
+      "ready": false,
+      "url": null
+    },
+    {
+      "id": "reiver",
+      "name": "Mainland Raiders",
+      "kind": "T-shirt · front print",
+      "blurb": "Bell, Elliot, Armstrong, Irving, Maxwell, Noble. The reiver surnames as a border ballad roll-call, for anyone who has had their tool cupboard taken off them.",
+      "art": null,
+      "ready": false,
+      "url": null
+    }
+  ]
+}
