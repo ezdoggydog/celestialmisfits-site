@@ -13,15 +13,42 @@
     "ready:    true once a 300-DPI print file exists. See notes below.",
     "",
     "PRINT FILES. Fourthwall wants roughly 4500x5400px at 300 DPI for a full front",
-    "print, on a transparent PNG. Most of our art is web-sized and will NOT hold up:",
-    "motto_seal is 640x640 (about 2 inches printed) and logo_banner_hires is 1984x992.",
-    "Both need re-rendering large before anything goes on a garment."
+    "print, on a transparent PNG. ALL of our art is web-sized and none of it will hold",
+    "up. Current sources, every one of them short:",
+    "",
+    "    bo.png                549x700    transparent already, which is the right",
+    "                                     shape of file -- just far too small",
+    "    bo_moon_wide.jpg      895x426",
+    "    motto_seal.jpg        640x640    prints at about two inches",
+    "    logo_banner_hires.png 1984x992   'hires' in name only, for this purpose",
+    "",
+    "Every one needs re-rendering large at source. Do NOT upscale: these are detailed",
+    "renders -- rust texture, fur, star fields -- and an upscaler turns all three to",
+    "porridge at exactly the size a shirt shows it off."
   ],
 
   "store": null,
   "tagline": "Wear it. Nobody out there knows what it means, and that is the point.",
 
   "products": [
+    {
+      "id": "bo",
+      "name": "Bo",
+      "kind": "T-shirt · front print",
+      "blurb": "A bloodhound in a patched spacesuit with a cigar, looking like he has had a long day. He needs no explaining and no server behind him — which is exactly why he is the one strangers will ask about.",
+      "art": "img/bo.png",
+      "ready": false,
+      "url": null
+    },
+    {
+      "id": "bo-moon",
+      "name": "Bo on the Moon",
+      "kind": "T-shirt · front print",
+      "blurb": "The same hound, sat on the gold crescent in a field of stars. The whole logo in one picture, which the wordmark on its own never was.",
+      "art": "img/bo_moon_wide.jpg",
+      "ready": false,
+      "url": null
+    },
     {
       "id": "seal",
       "name": "Where Common Sense Goes To Die",
