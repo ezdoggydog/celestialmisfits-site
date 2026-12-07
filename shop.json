@@ -18,6 +18,7 @@
     "",
     "    bo.png                549x700    transparent already, which is the right",
     "                                     shape of file -- just far too small",
+    "    logo_bo_full.png      640x640    the full crest -- render this one big first",
     "    bo_moon_wide.jpg      895x426",
     "    motto_seal.jpg        640x640    prints at about two inches",
     "    logo_banner_hires.png 1984x992   'hires' in name only, for this purpose",
@@ -31,6 +32,15 @@
   "tagline": "Wear it. Nobody out there knows what it means, and that is the point.",
 
   "products": [
+    {
+      "id": "logo",
+      "name": "Celestial Misfits",
+      "kind": "T-shirt · front print",
+      "blurb": "The full crest: Bo up over the crescent with a cigar, the wordmark beneath him, the star and wings under that. Everything the server is, in one circle — this is the one to start with.",
+      "art": "img/logo_bo_full.png",
+      "ready": false,
+      "url": null
+    },
     {
       "id": "bo",
       "name": "Bo",
@@ -55,15 +65,6 @@
       "kind": "T-shirt · front print",
       "blurb": "The server motto, as a cast-iron seal. A brain in a lightbulb, a headstone for common sense, and a medal for the opposite. Reads as a crest from across a room and as a joke up close.",
       "art": "img/motto_seal.jpg",
-      "ready": false,
-      "url": null
-    },
-    {
-      "id": "wordmark",
-      "name": "Celestial Misfits",
-      "kind": "T-shirt · back print",
-      "blurb": "The wordmark and the gold crescent on a field of stars. Wide, so it wants the back of the shirt, with the small seal on the front left chest.",
-      "art": "img/logo_banner_hires.png",
       "ready": false,
       "url": null
     },
