@@ -67,17 +67,17 @@
       "id": "darkside-badge",
       "name": "The Dark Side",
       "kind": "T-shirt · front print",
-      "blurb": "The raid server's badge. Same hound, except this one has been somewhere worse — battered helmet, one eye lit by fire, cigar still going. Not a friendlier version of the Misfits crest and not meant to be.",
+      "blurb": "The raid server's badge. A hooded corbie on a broken gatepost inside a rusted iron roundel, crescent behind, embers at the foot of it. The bird belongs to no clan, which is the point.",
       "art": "img/print/darkside_badge.png",
       "ready": false,
       "url": null
     },
     {
       "id": "darkside-banner",
-      "name": "Dark Side — Raid Server",
+      "name": "Dark Side — Wordmark",
       "kind": "T-shirt · back print",
-      "blurb": "Bo in a gas mask and plate carrier against a burning city on the moon, with THE DARK SIDE across it. Wide, so it wants the back, with the badge small on the front.",
-      "art": "img/darkside/banner_1024x512.png",
+      "blurb": "THE DARK SIDE in cracked stone letters with the hooded corbie at the head of it. Wide, so it wants the back, with the badge small on the front. Dark on dark — needs a light shirt or a pale ink.",
+      "art": "img/print/darkside_lockup.png",
       "ready": false,
       "url": null
     },
