@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-17",
   "page": "https://celestialmisfits.com/guide.html",
   "topics": [
     {
@@ -53,6 +53,10 @@
         [
           "/key",
           "Your keyring: lock codes, who can open what, and auto-closing doors. Also /keyring, /locker or /ac."
+        ],
+        [
+          "/bags",
+          "How many sleeping bags and beds you have down, and how many you can have. Five unless you have been given more."
         ]
       ]
     },

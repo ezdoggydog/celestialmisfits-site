@@ -1,7 +1,58 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-17",
  "page": "https://celestialmisfits.com/week",
  "weeks": [
+  {
+   "id": "2026-12-11",
+   "dates": "Dec 11 – 17, 2026",
+   "title": "Thirty new skins, a limit on sleeping bags, and portals that stop sending you back",
+   "headline": "Thirty skins went into the skin box this week, most of them clothes. Sleeping bags have a limit now, and arriving through a portal no longer posts you straight back where you came from.",
+   "sections": [
+    {
+     "name": "New",
+     "items": [
+      [
+       "Thirty new skins in the box",
+       "Mostly clothes: the Gentleman burlap set, two tracksuits, gloves, two pairs of sneakers, and a row of Don pinstripe suits with the waistcoats, fedoras and spectator shoes to go with them. Our own Foam Club and the Misfits KA-BAR are in too, along with a locker, a garage door, two metal doors, a wooden door and a stone skin for the metal embrasure. Open /skinbox and have a look."
+      ],
+      [
+       "Sleeping bags have a limit now",
+       "Five each, unless you have been given more. /bags tells you how many you have down and how many you can have. If a bag gets refused you get it back — we are not taking one off you for a limit you did not know about."
+      ],
+      [
+       "Legendary calves are born with good genes",
+       "A legendary calf — about one birth in a hundred, in your own herd — now comes out purebred in three of its five genes. Which three is luck, so no two legendaries are the same, and the other two still have to be bred the long way."
+      ]
+     ]
+    },
+    {
+     "name": "Better",
+     "items": [
+      [
+       "Vehicles you spawn survive a restart",
+       "A vehicle spawned from one of the Karuza vehicle items used to be gone after the next server restart. It stays put now, on both servers."
+      ],
+      [
+       "Portals stop posting you back",
+       "You would arrive on the other server, the welcome window would open while you were still standing on the pad, and the pad would send you back where you came from. The welcome now waits until you step off. Cancelling a departure no longer eats your next trip either, and the pad is drawn as a circle on the floor instead of a dot."
+      ],
+      [
+       "The HUD says which server you are on",
+       "There is a row for the server name now, and a long line splits evenly across two rows instead of filling one and spilling the rest of it."
+      ]
+     ]
+    },
+    {
+     "name": "Coming soon",
+     "items": [
+      [
+       "Grimwood town",
+       "Still being built: shops, a square, apartments and townhomes, with the units and the homes leased to players rather than handed out. The shop fronts are going in one at a time, which is the slow part."
+      ]
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-11-27",
    "dates": "Nov 27 – Dec 3, 2026",
