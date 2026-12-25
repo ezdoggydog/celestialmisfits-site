@@ -5,12 +5,20 @@
   {
    "id": "2026-11-27",
    "dates": "Nov 27 – Dec 3, 2026",
-   "title": "Save a base and move it, a walkable map of the island, and new skins",
-   "headline": "You can now save one base and put it back somewhere else. There's also a 3D map of the whole server you can walk around in your browser.",
+   "title": "Bo is on the server, save a base and move it, and a walkable map of the island",
+   "headline": "Beauregarde answers questions in chat now — start a line with 'Bo,' and ask him something. You can also save one base and put it back somewhere else, and there's a 3D map of the whole server you can walk around in your browser.",
    "sections": [
     {
      "name": "New",
      "items": [
+      [
+       "Ask Bo",
+       "Beauregarde's on the server now, and he answers questions in chat. Start a line with 'Bo,' and ask him something — Bo, how do I save a base? He knows every command we've got, what's new this week, the server time and who's online. For 45 seconds after he answers you can ask again without the 'Bo,' as long as it ends in a question mark. He won't invent a command we don't have, and when he doesn't know he'll point you at /tickets. He's a dog and not a search engine, so if you turn it into homework he'll say so."
+      ],
+      [
+       "Every past week in one place",
+       "The CHANGELOG tab in /info now holds the last six weeks of this page, newest first. /news still walks through the whole history with Older and Newer."
+      ],
       [
        "Save a base and move it",
        "/savebase <name> saves the base you're looking at — look at a wall or foundation, and you need to be authed on its tool cupboard. /restorebase <name> puts it back wherever you're looking. /mybase shows what you've got. It MOVES a base rather than copying it, so the original has to come down first, and containers come back empty."
@@ -32,6 +40,14 @@
     {
      "name": "Better",
      "items": [
+      [
+       "A new Welcome tab",
+       "Bo's on it now instead of the whole banner, and the greeting changes every day. Everyone on the server reads the same one you do, so you can quote it at each other."
+      ],
+      [
+       "Rust's December update broke a few things, and they're fixed",
+       "The skin box, base saving, the timed crates and the hired NPCs all stopped working when Rust updated on the 3rd. All four are patched and running again. If something else still looks broken, say so in a ticket."
+      ],
       [
        "/ticket works now",
        "It was always /tickets. Both do the same thing."
