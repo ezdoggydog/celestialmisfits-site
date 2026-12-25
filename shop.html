@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shop | Celestial Misfits Rust PvE Server</title>
+<meta name="description" content="Celestial Misfits shirts and merch. Printed to order, shipped direct — our own artwork, nothing borrowed.">
+<link rel="canonical" href="https://celestialmisfits.com/shop.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Celestial Misfits">
+<meta property="og:title" content="Shop | Celestial Misfits Rust PvE Server">
+<meta property="og:description" content="Celestial Misfits shirts and merch. Printed to order, shipped direct.">
+<meta property="og:url" content="https://celestialmisfits.com/shop.html">
+<meta property="og:image" content="https://celestialmisfits.com/img/motto_seal.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a1028">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Archivo:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* The shop. Products live in shop.json — add one there, never here. */
+:root {
+  --sky: #0a1028; --sky-2: #121a3d; --sky-3: #1b2552;
+  --moon: #efe4c8; --moon-dim: #b9b2a0; --rust: #d0612e; --gold: #f0b94a;
+  --display: "Bungee", "Arial Black", Impact, sans-serif;
+  --body: "Archivo", "Segoe UI", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "Consolas", monospace;
+  color-scheme: dark;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--sky); color: var(--moon); font-family: var(--body); font-size: 16px; line-height: 1.55; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--sky); }
+a { color: var(--gold); }
+a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.wrap { max-width: 1040px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+
+.top { border-bottom: 1px solid var(--sky-3); }
+.top .wrap { display: flex; align-items: center; gap: 16px; padding-block: 10px; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--moon); font-family: var(--display); font-size: 15px; }
+.brand img { width: 34px; height: 34px; border-radius: 50%; }
+.top nav { margin-left: auto; display: flex; gap: 18px; flex-wrap: wrap; }
+.top nav a { color: var(--moon-dim); text-decoration: none; font-size: 14px; font-weight: 500; }
+.top nav a:hover, .top nav a[aria-current] { color: var(--moon); }
+
+.intro { padding-block: 36px 8px; }
+.eyebrow { font-family: var(--mono); font-size: 12px; color: var(--rust); letter-spacing: .14em; text-transform: uppercase; }
+h1 { font-family: var(--display); font-weight: 400; font-size: clamp(30px, 5vw, 48px); line-height: 1.05; margin: 6px 0 10px; text-wrap: balance; }
+.lead { color: var(--moon-dim); max-width: 64ch; margin: 0; }
+
+.banner { margin: 22px 0 0; border-left: 3px solid var(--rust); background: var(--sky-2); padding: 14px 18px; border-radius: 0 8px 8px 0; max-width: 72ch; }
+.banner p { margin: 0; }
+.banner b { color: var(--gold); }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; padding-block: 26px 30px; }
+.card { background: var(--sky-2); border: 1px solid var(--sky-3); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
+.shot { aspect-ratio: 1; background: #090d20; display: flex; align-items: center; justify-content: center; border-bottom: 1px solid var(--sky-3); }
+.shot img { width: 100%; height: 100%; max-width: 100%; object-fit: contain; padding: 14px; }
+.shot .none { color: #4a5478; font-family: var(--mono); font-size: 12px; text-align: center; padding: 16px; }
+.card .body { padding: 16px 18px 18px; display: flex; flex-direction: column; flex: 1; min-width: 0; }
+.card h2 { margin: 0 0 2px; font-family: var(--display); font-weight: 400; font-size: 17px; line-height: 1.2; }
+.kind { font-family: var(--mono); font-size: 11px; color: var(--rust); text-transform: uppercase; letter-spacing: .08em; margin: 0 0 8px; }
+.card p.blurb { color: var(--moon-dim); font-size: 14.5px; margin: 0 0 14px; flex: 1; }
+.btn { display: inline-block; background: var(--rust); color: #fff; text-decoration: none; font-weight: 700; padding: 9px 16px; border-radius: 8px; font-size: 14px; text-align: center; }
+.btn:hover { background: var(--gold); color: #1a1205; }
+.btn.off { background: var(--sky-3); color: var(--moon-dim); cursor: default; pointer-events: none; }
+
+.more { color: var(--moon-dim); font-size: 14px; padding-bottom: 30px; max-width: 70ch; }
+.more h2 { font-family: var(--display); font-weight: 400; font-size: 20px; color: var(--moon); margin-bottom: 6px; }
+footer { padding-block: 24px 40px; color: var(--moon-dim); font-size: 14px; border-top: 1px solid var(--sky-3); }
+@media (max-width: 640px) { .top nav { margin-left: 0; gap: 14px; } }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="img/icon.png" alt="">Celestial Misfits</a>
+    <nav aria-label="Site">
+      <a href="index.html#about">About</a>
+      <a href="index.html#seasons">Seasons</a>
+      <a href="index.html#arsenal">Arsenal</a>
+      <a href="guide.html">Player guide</a>
+      <a href="features.html">How it works</a>
+      <a href="rust-info.html">Know-how</a>
+      <a href="plugins.html">Plugins</a>
+      <a href="shop.html" aria-current="page">Shop</a>
+      <a href="status.html">This week</a>
+      <a href="map.html">Map</a>
+      <a href="help.html" style="color: var(--gold)">You're not alone</a>
+    </nav>
+  </div>
+</header>
+
+<section class="wrap intro">
+  <div class="eyebrow">Shop</div>
+  <h1>Wear the server</h1>
+  <p class="lead" id="tagline">Printed to order and shipped straight to you — nothing is sitting in a box in anyone's garage. Every design here is ours.</p>
+  <div class="banner" id="banner" hidden><p></p></div>
+</section>
+
+<div class="wrap grid" id="grid"></div>
+
+<section class="wrap more">
+  <h2>How this works</h2>
+  <p>Shirts are printed when you order one, by a print-on-demand shop, and posted to you directly. That means no minimum order and no waiting for a batch — one shirt is a perfectly normal order.</p>
+  <p>Everything on this page is artwork we drew for this server. There is no Rust or Facepunch artwork on any of it, and there never will be.</p>
+  <p>If you want a design that is not here, say so in the <a href="https://discord.gg/G575TtECm" target="_blank" rel="noopener">Discord</a>. Half of what is on this page started as someone asking.</p>
+</section>
+
+<footer>
+  <div class="wrap">Questions? MoonDoggy on Discord: <b>zzmoondoggy</b> · <a href="help.html">You're not alone</a> · <a href="index.html">Back to Celestial Misfits</a></div>
+</footer>
+
+<script>
+// Products live in shop.json, same as commands.json and week.json elsewhere on
+// the site. Adding a shirt is editing that file; this page never needs touching.
+const grid = document.getElementById("grid");
+
+function esc(s) {
+  return String(s == null ? "" : s)
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function card(p) {
+  const el = document.createElement("article");
+  el.className = "card";
+
+  const shot = p.art
+    ? `<img loading="lazy" src="${esc(p.art)}" alt="${esc(p.name)}">`
+    : `<div class="none">design<br>in progress</div>`;
+
+  // A product with no url is designed but not listed. Show it, but never show a
+  // buy button that goes nowhere — a dead button reads as a broken shop.
+  const buy = p.url
+    ? `<a class="btn" href="${esc(p.url)}" target="_blank" rel="noopener">Buy</a>`
+    : `<span class="btn off">Coming soon</span>`;
+
+  el.innerHTML =
+    `<div class="shot">${shot}</div>` +
+    `<div class="body">` +
+      `<h2>${esc(p.name)}</h2>` +
+      `<p class="kind">${esc(p.kind || "")}</p>` +
+      `<p class="blurb">${esc(p.blurb || "")}</p>` +
+      buy +
+    `</div>`;
+  return el;
+}
+
+fetch("shop.json", { cache: "no-cache" })
+  .then(r => r.ok ? r.json() : Promise.reject(r.status))
+  .then(data => {
+    if (data.tagline) document.getElementById("tagline").textContent = data.tagline;
+
+    const products = Array.isArray(data.products) ? data.products : [];
+    const live = products.filter(p => p.url).length;
+
+    const banner = document.getElementById("banner");
+    if (!data.store) {
+      banner.querySelector("p").innerHTML =
+        "<b>The shop is not open yet.</b> These are the designs going on the first run. " +
+        "Tell us in the Discord which you would actually wear — that decides what gets printed first.";
+      banner.hidden = false;
+    } else if (live < products.length) {
+      banner.querySelector("p").innerHTML =
+        `<b>${live} of ${products.length} designs are listed so far.</b> The rest are on the way. ` +
+        `<a href="${esc(data.store)}" target="_blank" rel="noopener">Visit the shop</a>`;
+      banner.hidden = false;
+    }
+
+    if (products.length === 0) {
+      grid.innerHTML = '<p class="blurb">Nothing listed yet.</p>';
+      return;
+    }
+    products.forEach(p => grid.appendChild(card(p)));
+  })
+  .catch(() => {
+    grid.innerHTML =
+      '<p class="blurb">The shop list would not load. Try again in a moment, or ask in the ' +
+      '<a href="https://discord.gg/G575TtECm" target="_blank" rel="noopener">Discord</a>.</p>';
+  });
+</script>
+
+</body>
+</html>

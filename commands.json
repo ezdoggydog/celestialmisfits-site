@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-25",
   "page": "https://celestialmisfits.com/guide.html",
   "topics": [
     {
@@ -57,6 +57,18 @@
         [
           "/key",
           "Your keyring: lock codes, who can open what, and auto-closing doors. Also /keyring, /locker or /ac."
+        ],
+        [
+          "/healthbar",
+          "VIP. Turn the health bar over whatever you're shooting on or off"
+        ],
+        [
+          "/healthbar <colour>",
+          "VIP. Orange, Green, Blue or Red"
+        ],
+        [
+          "/healthbar list",
+          "VIP. Show the colours you can pick"
         ],
         [
           "Bo, <your question>",

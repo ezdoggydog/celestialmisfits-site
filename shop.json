@@ -1,0 +1,112 @@
+{
+  "_comment": [
+    "THE SHOP. Read by shop.html — add a product here, never in the HTML.",
+    "",
+    "store:    the Fourthwall storefront. null until MoonDoggy has set it up;",
+    "          while it is null the page says 'opening soon' instead of pretending.",
+    "",
+    "Each product: url is the Fourthwall product link. null means 'designed but not",
+    "listed yet', and the card shows it greyed with no buy button. That is deliberate —",
+    "a dead buy button is worse than an honest 'coming'.",
+    "",
+    "art:      the design as it appears on the shirt, for the card preview.",
+    "ready:    true once a 300-DPI print file exists. See notes below.",
+    "",
+    "PRINT FILES. Fourthwall wants roughly 4500x5400px at 300 DPI for a full front",
+    "print, on a transparent PNG. ALL of our art is web-sized and none of it will hold",
+    "up. Current sources, every one of them short:",
+    "",
+    "    bo.png                549x700    transparent already, which is the right",
+    "                                     shape of file -- just far too small",
+    "    print/misfits_crest.png  1205x1753  CUT AND READY. Real alpha, edge sits on",
+    "                                     the art's own black outline. 4.0x5.8in at",
+    "                                     300 DPI, 8x11.7in at 150. Good for a chest",
+    "                                     print now; a full 12in front wants ~3600px.",
+    "    logo_bo_full.png      640x640    the small original of the same crest",
+    "    bo_moon_wide.jpg      895x426",
+    "    motto_seal.jpg        640x640    prints at about two inches",
+    "    logo_banner_hires.png 1984x992   'hires' in name only, for this purpose",
+    "",
+    "Every one needs re-rendering large at source. Do NOT upscale: these are detailed",
+    "renders -- rust texture, fur, star fields -- and an upscaler turns all three to",
+    "porridge at exactly the size a shirt shows it off."
+  ],
+
+  "store": null,
+  "tagline": "Wear it. Nobody out there knows what it means, and that is the point.",
+
+  "products": [
+    {
+      "id": "logo",
+      "name": "Celestial Misfits",
+      "kind": "T-shirt · front print",
+      "blurb": "The full crest: Bo up over the crescent with a cigar, the wordmark beneath him, the star and wings under that. Everything the server is, in one picture — this is the one to start with.",
+      "art": "img/print/misfits_crest.png",
+      "ready": false,
+      "url": null
+    },
+    {
+      "id": "bo",
+      "name": "Bo",
+      "kind": "T-shirt · front print",
+      "blurb": "A bloodhound in a patched spacesuit with a cigar, looking like he has had a long day. He needs no explaining and no server behind him — which is exactly why he is the one strangers will ask about.",
+      "art": "img/bo.png",
+      "ready": false,
+      "url": null
+    },
+    {
+      "id": "bo-moon",
+      "name": "Bo on the Moon",
+      "kind": "T-shirt · front print",
+      "blurb": "The same hound, sat on the gold crescent in a field of stars. The whole logo in one picture, which the wordmark on its own never was.",
+      "art": "img/bo_moon_wide.jpg",
+      "ready": false,
+      "url": null
+    },
+    {
+      "id": "darkside-badge",
+      "name": "The Dark Side",
+      "kind": "T-shirt · front print",
+      "blurb": "The raid server's badge. A hooded corbie on a broken gatepost inside a rusted iron roundel, crescent behind, embers at the foot of it. The bird belongs to no clan, which is the point.",
+      "art": "img/print/darkside_badge.png",
+      "ready": false,
+      "url": null
+    },
+    {
+      "id": "darkside-banner",
+      "name": "Dark Side — Wordmark",
+      "kind": "T-shirt · back print",
+      "blurb": "THE DARK SIDE in cracked stone letters with the hooded corbie at the head of it. Wide, so it wants the back, with the badge small on the front. Two versions: dark type for light shirts, bone type for dark ones.",
+      "art": "img/print/darkside_lockup.png",
+      "ready": false,
+      "url": null
+    },
+    {
+      "id": "seal",
+      "name": "Where Common Sense Goes To Die",
+      "kind": "T-shirt · front print",
+      "blurb": "The server motto, as a cast-iron seal. A brain in a lightbulb, a headstone for common sense, and a medal for the opposite. Reads as a crest from across a room and as a joke up close.",
+      "art": "img/motto_seal.jpg",
+      "ready": false,
+      "url": null
+    },
+    {
+      "id": "grimwood-motors",
+      "name": "Grimwood Motors",
+      "kind": "T-shirt · front print",
+      "blurb": "The dealership wordmark, straight off the sign in Grimwood. An in-joke for anyone who has been there and an honest-looking old car dealer's shirt for anyone who has not.",
+      "art": null,
+      "ready": false,
+      "url": null
+    },
+    {
+      "id": "reiver",
+      "name": "Mainland Raiders",
+      "kind": "T-shirt · front print",
+      "blurb": "Bell, Elliot, Armstrong, Irving, Maxwell, Noble. The reiver surnames as a border ballad roll-call, for anyone who has had their tool cupboard taken off them.",
+      "art": null,
+      "ready": false,
+      "url": null
+    }
+  ]
+}
