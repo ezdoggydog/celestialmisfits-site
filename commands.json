@@ -65,6 +65,10 @@
         [
           "/healthbar list",
           "VIP. Show the colours you can pick"
+        ],
+        [
+          "/bags",
+          "How many sleeping bags and beds you have down, and how many you can have. Five unless you have been given more."
         ]
       ]
     },
