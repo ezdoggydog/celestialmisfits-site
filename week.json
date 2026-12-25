@@ -1,7 +1,58 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-10",
  "page": "https://celestialmisfits.com/week",
  "weeks": [
+  {
+   "id": "2026-12-04",
+   "dates": "Dec 4 – 10, 2026",
+   "title": "Food that stacks in the fridge, a shop, and portals you can see",
+   "headline": "Perishable food now shares one timer when it goes in a fridge, so milk stops filling the whole thing two bottles at a time. There's also a shop on the website, and the portal spheres are switched on here at last.",
+   "sections": [
+    {
+     "name": "New",
+     "items": [
+      [
+       "Food stacks in the fridge now",
+       "Milk used to fill a fridge one or two bottles at a time, because every bottle carried its own spoil timer down to the second and Rust won't stack two items whose timers differ. Perishable food put in a fridge now shares one timer and stacks. The stack takes the shortest time left of anything in it, so this never makes food last longer than it would have — it just stops a fridge filling up with single bottles. A renamed or skinned item won't fold into a plain one."
+      ],
+      [
+       "A shop",
+       "celestialmisfits.com/shop — shirts and merch, printed to order and shipped direct. Misfits and the Dark Side both. All our own artwork, nothing borrowed."
+      ],
+      [
+       "The plugins we wrote, given away",
+       "celestialmisfits.com/plugins — the plugins we built for this server, free under MIT. Drop the .cs in and it runs on Carbon or Oxide. Not much use to you unless you run a server yourself, but it's there, and there's a Plugins link in the nav on every page now."
+      ]
+     ]
+    },
+    {
+     "name": "Better",
+     "items": [
+      [
+       "You can see the portals now",
+       "The portal spheres were on over on the Dark Side and switched off here, which is why a portal on Misfits looked like an empty pad. They're on. Nothing about how they work has changed."
+      ],
+      [
+       "/key stops locking what already locks itself",
+       "Mailboxes and vending machines both come with their own locking, and Keyring was fitting a second lock on top of it. It leaves them alone now."
+      ]
+     ]
+    },
+    {
+     "name": "Coming soon",
+     "items": [
+      [
+       "Calling in a Bradley or a patrol helicopter",
+       "Both are on the server and the settings are done. The idea: you buy a signal with RP, fight what turns up, and keep what falls out. No RP and no XP for the kill — the loot is the reward, and this isn't meant to be something you farm. Only you and your team can damage the one you called and the crates lock to you, it can't touch another player or their base, and you hold one of each at a time with four helicopters on the map. Your own base is fair game if you fight it off your own roof. The vanilla patrol heli carries on exactly as it does today. Not open to players yet."
+      ],
+      [
+       "Grimwood town",
+       "Still being built: shops, a square, apartments and townhomes, with the units and the homes leased to players rather than handed out. The shop fronts are going in one at a time now, which is the slow part."
+      ]
+     ]
+    }
+   ]
+  },
   {
    "id": "2026-11-27",
    "dates": "Nov 27 – Dec 3, 2026",
