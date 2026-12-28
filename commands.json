@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-28",
   "page": "https://celestialmisfits.com/guide.html",
   "topics": [
     {
@@ -521,6 +521,26 @@
         [
           "My Vehicles: Pickup",
           "Stand near it to pack it back into your inventory (empty it first)"
+        ],
+        [
+          "/plate",
+          "Put a licence plate on the vehicle you are looking at. Grimwood issues the number."
+        ],
+        [
+          "/plate vip",
+          "A VIP plate instead, if you have the tier."
+        ],
+        [
+          "/plate police",
+          "A police plate instead, if you have the tier."
+        ],
+        [
+          "/plate custom Moon 1",
+          "Ask for your own wording. Up to 10 characters, letters, numbers and spaces. It is not instant — the plate is made up and fitted later, usually within a few hours."
+        ],
+        [
+          "/unplate",
+          "Take the plate off again."
         ]
       ]
     },
