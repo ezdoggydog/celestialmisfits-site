@@ -93,6 +93,53 @@
       ]
     },
     {
+      "id": "backpack",
+      "title": "Your backpack",
+      "blurb": "More than a bag. What is in it counts as if it were in your inventory when you craft, build, repair or reload — you do not have to take anything out first.",
+      "cmds": [
+        [
+          "/backpack",
+          "Open your backpack (/bp works too)."
+        ],
+        [
+          "Pages",
+          "Each page can be named — type over \"Page N\" — and given a type: Food, Ammo, Medical, Building and so on. Gather, Deposit and Combine send things to the page that matches first."
+        ],
+        [
+          "Sort",
+          "Put the page in order. The C beside it sorts by category instead, so food sits with food."
+        ],
+        [
+          "Search",
+          "Type to filter the page down to what you are looking for."
+        ],
+        [
+          "Gather",
+          "Picked-up items go straight to the backpack. Off, All, or only things you already have some of."
+        ],
+        [
+          "Deposit",
+          "Move things from your inventory into the backpack, into the pages they belong on."
+        ],
+        [
+          "Craft",
+          "Craft using your inventory and backpack together. It pulls what it needs and starts the craft."
+        ],
+        [
+          "Trash",
+          "Click, confirm, then anything you drag out is destroyed. Stays on until you close the backpack."
+        ],
+        [
+          "/backpack untrash",
+          "Changed your mind. Brings back the last 20 things you trashed."
+        ],
+        [
+          "Food keeps",
+          "Food does not spoil in your backpack. Put the meat in the bag and it waits for you."
+        ]
+      ]
+    },
+    {
       "id": "chat",
       "title": "Chat and friends",
       "blurb": "Private messages, ignore lists and your chat settings.",
