@@ -1,168 +1,210 @@
 {
- "updated": "2026-12-03",
- "page": "https://celestialmisfits.com/week",
- "weeks": [
-  {
-   "id": "2026-11-27",
-   "dates": "Nov 27 – Dec 3, 2026",
-   "title": "Bo is on the server, save a base and move it, and a walkable map of the island",
-   "headline": "Beauregarde answers questions in chat now — start a line with 'Bo,' and ask him something. You can also save one base and put it back somewhere else, and there's a 3D map of the whole server you can walk around in your browser.",
-   "sections": [
+  "updated": "2026-12-29",
+  "page": "https://celestialmisfits.com/week",
+  "weeks": [
     {
-     "name": "New",
-     "items": [
-      [
-       "Ask Bo",
-       "Beauregarde's on the server now, and he answers questions in chat. Start a line with 'Bo,' and ask him something — Bo, how do I save a base? He knows every command we've got, what's new this week, the server time and who's online. For 45 seconds after he answers you can ask again without the 'Bo,' as long as it ends in a question mark. He won't invent a command we don't have, and when he doesn't know he'll point you at /tickets. He's a dog and not a search engine, so if you turn it into homework he'll say so."
-      ],
-      [
-       "Every past week in one place",
-       "The CHANGELOG tab in /info now holds the last six weeks of this page, newest first. /news still walks through the whole history with Older and Newer."
-      ],
-      [
-       "Save a base and move it",
-       "/savebase <name> saves the base you're looking at — look at a wall or foundation, and you need to be authed on its tool cupboard. /restorebase <name> puts it back wherever you're looking. /mybase shows what you've got. It MOVES a base rather than copying it, so the original has to come down first, and containers come back empty."
-      ],
-      [
-       "Put it back if you place it wrong",
-       "/undobase takes the last base you placed away again and gives you the placement back. If you've already put things in its boxes it'll warn you before destroying anything."
-      ],
-      [
-       "A walkable 3D map of the island",
-       "celestialmisfits.com/map.html — the whole server, in your browser, no download. Have a look around before you pick a build spot."
-      ],
-      [
-       "New backpack and hat skins",
-       "Two Clan Little backpacks, the crest one and the full coat of arms, both on the Morton Rigg tartan. Plus the Misfits Noob Cap and the Large Misfits Backpack. Find them in the skin box."
+      "id": "2026-12-23",
+      "dates": "Dec 23 – 29, 2026",
+      "title": "Licence plates for your vehicles, and you can now hire a heckler",
+      "headline": "Every vehicle can carry a plate, and everyone gets one — not just VIP. VIP and admins can also pay to send a heckler after somebody.",
+      "sections": [
+        {
+          "name": "New",
+          "items": [
+            [
+              "Licence plates",
+              "/plate puts a plate on the vehicle you are looking at, and /unplate takes it off. Everyone gets the default Grimwood plate. VIP gets the VIP plate, and police get theirs."
+            ],
+            [
+              "Custom plates",
+              "VIP and up can ask for custom text with /plate custom MOON 1. It does not appear straight away — every custom is read by a person first, then painted. That wait is the point, not a bug."
+            ],
+            [
+              "Hire a heckler",
+              "VIP and admins can use /roast hire playername to send a heckler after anyone online for 100 scrap. Three an hour each, nobody can be heckled twice in a row, and the roast tells them who paid for it."
+            ]
+          ]
+        },
+        {
+          "name": "Better",
+          "items": [
+            [
+              "Your plate stays put",
+              "A plate now survives the vehicle being picked up and put back down. The server remembers the plate against you and that vehicle, and re-applies it."
+            ],
+            [
+              "Backpack commands written down",
+              "The whole backpack set — pages, sorting, what happens on death and on wipe — is now in the command guide. None of it is new, it had just never been written anywhere."
+            ],
+            [
+              "VIP commands are marked",
+              "Commands that need VIP now say so in the guide, so you are not left wondering why one did nothing."
+            ]
+          ]
+        }
       ]
-     ]
     },
     {
-     "name": "Better",
-     "items": [
-      [
-       "A new Welcome tab",
-       "Bo's on it now instead of the whole banner, and the greeting changes every day. Everyone on the server reads the same one you do, so you can quote it at each other."
-      ],
-      [
-       "Rust's December update broke a few things, and they're fixed",
-       "The skin box, base saving, the timed crates and the hired NPCs all stopped working when Rust updated on the 3rd. All four are patched and running again. If something else still looks broken, say so in a ticket."
-      ],
-      [
-       "/ticket works now",
-       "It was always /tickets. Both do the same thing."
-      ],
-      [
-       "Two commands that were never written down",
-       "/key (your locks, who can open what, and auto-closing doors) and /tickets have both been live for weeks and were missing from the guide. They're in it now — /commands, or celestialmisfits.com/guide.html."
-      ],
-      [
-       "Locks all answer to one place",
-       "Doors, hatches, boxes and vehicles now all go through the same system. If something won't open when it should, say so in a ticket — there's one place to look now instead of three."
+      "id": "2026-11-27",
+      "dates": "Nov 27 – Dec 3, 2026",
+      "title": "Bo is on the server, save a base and move it, and a walkable map of the island",
+      "headline": "Beauregarde answers questions in chat now — start a line with 'Bo,' and ask him something. You can also save one base and put it back somewhere else, and there's a 3D map of the whole server you can walk around in your browser.",
+      "sections": [
+        {
+          "name": "New",
+          "items": [
+            [
+              "Ask Bo",
+              "Beauregarde's on the server now, and he answers questions in chat. Start a line with 'Bo,' and ask him something — Bo, how do I save a base? He knows every command we've got, what's new this week, the server time and who's online. For 45 seconds after he answers you can ask again without the 'Bo,' as long as it ends in a question mark. He won't invent a command we don't have, and when he doesn't know he'll point you at /tickets. He's a dog and not a search engine, so if you turn it into homework he'll say so."
+            ],
+            [
+              "Every past week in one place",
+              "The CHANGELOG tab in /info now holds the last six weeks of this page, newest first. /news still walks through the whole history with Older and Newer."
+            ],
+            [
+              "Save a base and move it",
+              "/savebase <name> saves the base you're looking at — look at a wall or foundation, and you need to be authed on its tool cupboard. /restorebase <name> puts it back wherever you're looking. /mybase shows what you've got. It MOVES a base rather than copying it, so the original has to come down first, and containers come back empty."
+            ],
+            [
+              "Put it back if you place it wrong",
+              "/undobase takes the last base you placed away again and gives you the placement back. If you've already put things in its boxes it'll warn you before destroying anything."
+            ],
+            [
+              "A walkable 3D map of the island",
+              "celestialmisfits.com/map.html — the whole server, in your browser, no download. Have a look around before you pick a build spot."
+            ],
+            [
+              "New backpack and hat skins",
+              "Two Clan Little backpacks, the crest one and the full coat of arms, both on the Morton Rigg tartan. Plus the Misfits Noob Cap and the Large Misfits Backpack. Find them in the skin box."
+            ]
+          ]
+        },
+        {
+          "name": "Better",
+          "items": [
+            [
+              "A new Welcome tab",
+              "Bo's on it now instead of the whole banner, and the greeting changes every day. Everyone on the server reads the same one you do, so you can quote it at each other."
+            ],
+            [
+              "Rust's December update broke a few things, and they're fixed",
+              "The skin box, base saving, the timed crates and the hired NPCs all stopped working when Rust updated on the 3rd. All four are patched and running again. If something else still looks broken, say so in a ticket."
+            ],
+            [
+              "/ticket works now",
+              "It was always /tickets. Both do the same thing."
+            ],
+            [
+              "Two commands that were never written down",
+              "/key (your locks, who can open what, and auto-closing doors) and /tickets have both been live for weeks and were missing from the guide. They're in it now — /commands, or celestialmisfits.com/guide.html."
+            ],
+            [
+              "Locks all answer to one place",
+              "Doors, hatches, boxes and vehicles now all go through the same system. If something won't open when it should, say so in a ticket — there's one place to look now instead of three."
+            ]
+          ]
+        },
+        {
+          "name": "Coming soon",
+          "items": [
+            [
+              "Grimwood town",
+              "A proper town is being built: shops, a square, apartments and townhomes. The plan is to LEASE the units and the homes to players rather than hand them out."
+            ]
+          ]
+        }
       ]
-     ]
     },
     {
-     "name": "Coming soon",
-     "items": [
-      [
-       "Grimwood town",
-       "A proper town is being built: shops, a square, apartments and townhomes. The plan is to LEASE the units and the homes to players rather than hand them out."
+      "id": "2026-10-16",
+      "dates": "Oct 16 – 22, 2026",
+      "title": "Halloween wipe, the Dark Side, and a rocket called Kamikaze",
+      "headline": "Fresh Halloween wipe on Oct 22, a new name for our raid server, and a vehicle shop with almost everything in it.",
+      "sections": [
+        {
+          "name": "New",
+          "items": [
+            [
+              "Halloween wipe (Oct 22)",
+              "Same map, fresh start. Halloween runs through Oct 31: earn Ectoplasm with /ecto."
+            ],
+            [
+              "Rust's own Halloween, too",
+              "Live until Nov 5 on top of ours: Candy Hunts every couple of in-game days, build-your-own Frankenstein pets from scarecrow and mummy parts, and rifts that lead to a haunted dungeon. Enter if you dare."
+            ],
+            [
+              "The Dark Side",
+              "Our raid server has a new name, banner and icon. Rusty Pranks is retired."
+            ],
+            [
+              "Chat across both servers",
+              "Global chat now reaches both Misfits and the Dark Side, tagged with the server it came from. Team and clan chat across servers are next (only your own teammates will see them)."
+            ],
+            [
+              "Vehicle shop: 170+ vehicles",
+              "Karuza's whole lineup is in /vb (or /vehicle): cars, copters, trucks, karts, a flying broom, the Spookopter, a rocket chair... Your vehicle arrives as an item that may look like a box, or even a coffin. Place it, or use Spawn in My Vehicles."
+            ],
+            [
+              "The Kamikaze",
+              "A homemade rocket with a cockpit. It flies once. It can't hurt other players or bases, and Grimwood Mutual is still investigating."
+            ],
+            [
+              "Exploding cows",
+              "The CattlePult's cow now goes off like C4 when it lands. No refunds."
+            ],
+            [
+              "Special Delivery Special",
+              "A bolt-action rifle that sends a C4 from your inventory with every shot. 8 seconds between C4 shots."
+            ],
+            [
+              "Ageless livestock",
+              "/lm ageless keep stops an adult from dying of old age; /lm ageless keep herd does your whole herd, up to your limit. /lm young keep keeps calves small."
+            ],
+            [
+              "What's new, in game",
+              "Type /news (or /changelog) for this page right inside Rust, plus a THIS WEEK tab in /info. You'll get a heads-up when a new week is posted."
+            ]
+          ]
+        },
+        {
+          "name": "Better",
+          "items": [
+            [
+              "Smoother server",
+              "A week of tuning: the main server now runs at about 60 FPS where it used to sit in the 40s."
+            ],
+            [
+              "Shop messages you can see",
+              "Every vehicle shop action (bought, not enough scrap, recalled, picked up) now pops up as a banner on screen."
+            ],
+            [
+              "Stacks, the same on both servers",
+              "Resources, ammo, food, meds, explosives and deployables stack 1,000 times higher than normal Rust (scrap to 1,000,000). Guns, armor, clothes and tools no longer stack: one per slot, so skins, attachments and condition stay intact."
+            ]
+          ]
+        },
+        {
+          "name": "Coming soon",
+          "items": [
+            [
+              "Hall of Titles",
+              "Raider titles by difficulty (Doorknocker to Nightmare Raider) and the Banzai titles for Kamikaze pilots, with a page showing who holds what."
+            ],
+            [
+              "Raids that count at home",
+              "Raids finished on the Dark Side will pay RP and earn titles on Misfits."
+            ],
+            [
+              "Skywriting",
+              "Planes that leave smoke trails in the sky."
+            ],
+            [
+              "The Colony",
+              "An alien world. No air, low gravity, very funny ways to arrive. In the works; not this wipe."
+            ]
+          ]
+        }
       ]
-     ]
     }
-   ]
-  },
-  {
-   "id": "2026-10-16",
-   "dates": "Oct 16 – 22, 2026",
-   "title": "Halloween wipe, the Dark Side, and a rocket called Kamikaze",
-   "headline": "Fresh Halloween wipe on Oct 22, a new name for our raid server, and a vehicle shop with almost everything in it.",
-   "sections": [
-    {
-     "name": "New",
-     "items": [
-      [
-       "Halloween wipe (Oct 22)",
-       "Same map, fresh start. Halloween runs through Oct 31: earn Ectoplasm with /ecto."
-      ],
-      [
-       "Rust's own Halloween, too",
-       "Live until Nov 5 on top of ours: Candy Hunts every couple of in-game days, build-your-own Frankenstein pets from scarecrow and mummy parts, and rifts that lead to a haunted dungeon. Enter if you dare."
-      ],
-      [
-       "The Dark Side",
-       "Our raid server has a new name, banner and icon. Rusty Pranks is retired."
-      ],
-      [
-       "Chat across both servers",
-       "Global chat now reaches both Misfits and the Dark Side, tagged with the server it came from. Team and clan chat across servers are next (only your own teammates will see them)."
-      ],
-      [
-       "Vehicle shop: 170+ vehicles",
-       "Karuza's whole lineup is in /vb (or /vehicle): cars, copters, trucks, karts, a flying broom, the Spookopter, a rocket chair... Your vehicle arrives as an item that may look like a box, or even a coffin. Place it, or use Spawn in My Vehicles."
-      ],
-      [
-       "The Kamikaze",
-       "A homemade rocket with a cockpit. It flies once. It can't hurt other players or bases, and Grimwood Mutual is still investigating."
-      ],
-      [
-       "Exploding cows",
-       "The CattlePult's cow now goes off like C4 when it lands. No refunds."
-      ],
-      [
-       "Special Delivery Special",
-       "A bolt-action rifle that sends a C4 from your inventory with every shot. 8 seconds between C4 shots."
-      ],
-      [
-       "Ageless livestock",
-       "/lm ageless keep stops an adult from dying of old age; /lm ageless keep herd does your whole herd, up to your limit. /lm young keep keeps calves small."
-      ],
-      [
-       "What's new, in game",
-       "Type /news (or /changelog) for this page right inside Rust, plus a THIS WEEK tab in /info. You'll get a heads-up when a new week is posted."
-      ]
-     ]
-    },
-    {
-     "name": "Better",
-     "items": [
-      [
-       "Smoother server",
-       "A week of tuning: the main server now runs at about 60 FPS where it used to sit in the 40s."
-      ],
-      [
-       "Shop messages you can see",
-       "Every vehicle shop action (bought, not enough scrap, recalled, picked up) now pops up as a banner on screen."
-      ],
-      [
-       "Stacks, the same on both servers",
-       "Resources, ammo, food, meds, explosives and deployables stack 1,000 times higher than normal Rust (scrap to 1,000,000). Guns, armor, clothes and tools no longer stack: one per slot, so skins, attachments and condition stay intact."
-      ]
-     ]
-    },
-    {
-     "name": "Coming soon",
-     "items": [
-      [
-       "Hall of Titles",
-       "Raider titles by difficulty (Doorknocker to Nightmare Raider) and the Banzai titles for Kamikaze pilots, with a page showing who holds what."
-      ],
-      [
-       "Raids that count at home",
-       "Raids finished on the Dark Side will pay RP and earn titles on Misfits."
-      ],
-      [
-       "Skywriting",
-       "Planes that leave smoke trails in the sky."
-      ],
-      [
-       "The Colony",
-       "An alien world. No air, low gravity, very funny ways to arrive. In the works; not this wipe."
-      ]
-     ]
-    }
-   ]
-  }
- ]
+  ]
 }
