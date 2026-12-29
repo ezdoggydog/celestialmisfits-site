@@ -651,8 +651,8 @@
           "Talk back to your roaster (also /roast back)"
         ],
         [
-          "/roast hire",
-          "Send a heckler to whoever last killed you"
+          "/roast hire <player>",
+          "Send a heckler after anyone online, for 100 scrap (VIP)"
         ]
       ]
     },
