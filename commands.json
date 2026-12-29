@@ -56,15 +56,15 @@
         ],
         [
           "/healthbar",
-          "VIP. Turn the health bar over whatever you're shooting on or off (VIP)"
+          "VIP. Turn the health bar over whatever you're shooting on or off (VIP only)"
         ],
         [
           "/healthbar <colour>",
-          "VIP. Orange, Green, Blue or Red (VIP)"
+          "VIP. Orange, Green, Blue or Red (VIP only)"
         ],
         [
           "/healthbar list",
-          "VIP. Show the colours you can pick (VIP)"
+          "VIP. Show the colours you can pick (VIP only)"
         ],
         [
           "/bags",
@@ -80,19 +80,19 @@
       "cmds": [
         [
           "/savebase <name>",
-          "Save the base you are looking at. Look at a wall or foundation, not a door or a box, and you must be authorised on its tool cupboard. You can keep one saved base; /savebase <name> confirm saves over it."
+          "Save the base you are looking at. Look at a wall or foundation, not a door or a box, and you must be authorised on its tool cupboard. You can keep one saved base; /savebase <name> confirm saves over it (VIP only)"
         ],
         [
           "/restorebase <name>",
-          "Put your saved base where you are looking. The original has to be gone first, the spot has to be clear of other people's building privilege, and it cannot be near a monument. Containers come back empty."
+          "Put your saved base where you are looking. The original has to be gone first, the spot has to be clear of other people's building privilege, and it cannot be near a monument. Containers come back empty (VIP only)"
         ],
         [
           "/undobase",
-          "Take the last base you placed away again and get the placement back. If anything has been put in its boxes it will say so first — /undobase confirm goes ahead and destroys the contents."
+          "Take the last base you placed away again and get the placement back. If anything has been put in its boxes it will say so first — /undobase confirm goes ahead and destroys the contents (VIP only)"
         ],
         [
           "/mybase",
-          "What you have saved, how long ago, and how many placements are left."
+          "What you have saved, how long ago, and how many placements are left (VIP only)"
         ]
       ]
     },
@@ -421,43 +421,43 @@
       "cmds": [
         [
           "/claim",
-          "Look at a horse and take ownership (also /hclaim) (VIP)"
+          "Look at a horse and take ownership (also /hclaim) (VIP only)"
         ],
         [
           "/hunclaim",
-          "Look at your horse and let it go (VIP)"
+          "Look at your horse and let it go (VIP only)"
         ],
         [
           "/claim foal",
-          "Hold a Foal Token (or look at its crate): the foal appears in front of you. Also /breed foal (VIP)"
+          "Hold a Foal Token (or look at its crate): the foal appears in front of you. Also /breed foal (VIP only)"
         ],
         [
           "/breed",
-          "Help (VIP)"
+          "Help (VIP only)"
         ],
         [
           "/breed select",
-          "Look at a horse you've claimed and select it. Do it twice, for two of your horses (VIP)"
+          "Look at a horse you've claimed and select it. Do it twice, for two of your horses (VIP only)"
         ],
         [
           "/breed start",
-          "Start breeding the selected pair (they must be close together) (VIP)"
+          "Start breeding the selected pair (they must be close together) (VIP only)"
         ],
         [
           "/breed status",
-          "Who's breeding, time left, foals, predicted genes (VIP)"
+          "Who's breeding, time left, foals, predicted genes (VIP only)"
         ],
         [
           "/breed info",
-          "Look at a horse: its owner and genes (VIP)"
+          "Look at a horse: its owner and genes (VIP only)"
         ],
         [
           "/breed clear",
-          "Forget your selection (VIP)"
+          "Forget your selection (VIP only)"
         ],
         [
           "/breed cancel",
-          "Stop the active breeding (VIP)"
+          "Stop the active breeding (VIP only)"
         ]
       ]
     },
@@ -468,87 +468,87 @@
       "cmds": [
         [
           "/lm",
-          "Open the livestock window: your herd and settings (VIP)"
+          "Open the livestock window: your herd and settings (VIP only)"
         ],
         [
           "/lm help",
-          "Your guard turrets and any strikes against you (VIP)"
+          "Your guard turrets and any strikes against you (VIP only)"
         ],
         [
           "/lm family",
-          "Look at an animal: parents, siblings, offspring (VIP)"
+          "Look at an animal: parents, siblings, offspring (VIP only)"
         ],
         [
           "/lm limit",
-          "Your herd size and limit (VIP)"
+          "Your herd size and limit (VIP only)"
         ],
         [
           "/lm limit mine <number>",
-          "Choose your own herd size, up to the cap (VIP)"
+          "Choose your own herd size, up to the cap (VIP only)"
         ],
         [
           "/lm show",
-          "30-second overlay of your turrets and protected zones (VIP)"
+          "30-second overlay of your turrets and protected zones (VIP only)"
         ],
         [
           "/lm strikes",
-          "Who has strikes against this base (stand in your base) (VIP)"
+          "Who has strikes against this base (stand in your base) (VIP only)"
         ],
         [
           "/lm log [player]",
-          "The last 10 things that happened to your herd (VIP)"
+          "The last 10 things that happened to your herd (VIP only)"
         ],
         [
           "/lm wanted",
-          "Everyone who's hurt your herd, ranked (VIP)"
+          "Everyone who's hurt your herd, ranked (VIP only)"
         ],
         [
           "/lm pardon <player>",
-          "Forgive someone; your turrets leave them alone (VIP)"
+          "Forgive someone; your turrets leave them alone (VIP only)"
         ],
         [
           "/lm carry",
-          "Pick up the calf or lamb you're looking at (VIP)"
+          "Pick up the calf or lamb you're looking at (VIP only)"
         ],
         [
           "/lm place [number]",
-          "Put it down where you're looking (VIP)"
+          "Put it down where you're looking (VIP only)"
         ],
         [
           "/lm young keep",
-          "Look at a calf or lamb: it never grows up. /lm young release [all] lets it grow (VIP)"
+          "Look at a calf or lamb: it never grows up. /lm young release [all] lets it grow (VIP only)"
         ],
         [
           "/lm ageless keep",
-          "Look at an adult: it stops aging, so it won't die of old age (adults live about 72 hours otherwise) (VIP)"
+          "Look at an adult: it stops aging, so it won't die of old age (adults live about 72 hours otherwise) (VIP only)"
         ],
         [
           "/lm ageless keep herd",
-          "Every adult in your herd stops aging at once, up to your ageless limit (VIP)"
+          "Every adult in your herd stops aging at once, up to your ageless limit (VIP only)"
         ],
         [
           "/lm ageless",
-          "Your ageless animals and how many you can have (VIP)"
+          "Your ageless animals and how many you can have (VIP only)"
         ],
         [
           "/lm ageless release [all]",
-          "Let it (or all of yours) age normally again (VIP)"
+          "Let it (or all of yours) age normally again (VIP only)"
         ],
         [
           "/rodeo",
-          "Look at an adult bull (or a sheep, for mutton busting) and climb on. Lean with A and D. Last 8 seconds (VIP)"
+          "Look at an adult bull (or a sheep, for mutton busting) and climb on. Lean with A and D. Last 8 seconds (VIP only)"
         ],
         [
           "/rodeo top [sheep]",
-          "The leaderboard (VIP)"
+          "The leaderboard (VIP only)"
         ],
         [
           "/rodeo stats",
-          "Your own record (VIP)"
+          "Your own record (VIP only)"
         ],
         [
           "/rodeo unstick",
-          "If you're stuck sliding after a throw (VIP)"
+          "If you're stuck sliding after a throw (VIP only)"
         ]
       ]
     },
@@ -579,15 +579,11 @@
         ],
         [
           "/plate vip",
-          "A VIP plate instead, if you have the tier."
-        ],
-        [
-          "/plate police",
-          "A police plate instead, if you have the tier."
+          "A VIP plate instead, if you have the tier (VIP only)"
         ],
         [
           "/plate custom Moon 1",
-          "Ask for your own wording. Up to 10 characters, letters, numbers and spaces. It is not instant — the plate is made up and fitted later, usually within a few hours."
+          "Ask for your own wording. Up to 10 characters, letters, numbers and spaces. It is not instant — the plate is made up and fitted later, usually within a few hours (VIP only)"
         ],
         [
           "/unplate",
@@ -656,7 +652,7 @@
         ],
         [
           "/roast hire <player>",
-          "Send a heckler after anyone online, for 100 scrap (VIP)"
+          "Send a heckler after anyone online, for 100 scrap (VIP only)"
         ]
       ]
     },
@@ -682,7 +678,7 @@
     {
       "id": "raids",
       "title": "Raidable Bases",
-      "blurb": "Raidable Bases are on our OTHER server, not this one. Take the portal to get there (/portals shows it), and take your gear with you. It's still PvE: you raid the bases, not other players. Raid difficulty (Easy to Nightmare) is how tough the BASE is; your /difficulty level is separate and is about you. Vehicles can't be driven into a raid.",
+      "blurb": "Raidable Bases are on our OTHER server (The Dark Side), not this one. Take the portal to get there (/portals shows it), and take your gear with you. It's still PvE: you raid the bases, not other players. Raid difficulty (Easy to Nightmare) is how tough the BASE is; your /difficulty level is separate and is about you. Vehicles can't be driven into a raid.",
       "cmds": [
         [
           "/portals",
