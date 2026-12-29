@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "page": "https://celestialmisfits.com/guide.html",
   "topics": [
     {
@@ -53,6 +53,18 @@
         [
           "/key",
           "Your keyring: lock codes, who can open what, and auto-closing doors. Also /keyring, /locker or /ac."
+        ],
+        [
+          "/healthbar",
+          "VIP. Turn the health bar over whatever you're shooting on or off (VIP)"
+        ],
+        [
+          "/healthbar <colour>",
+          "VIP. Orange, Green, Blue or Red (VIP)"
+        ],
+        [
+          "/healthbar list",
+          "VIP. Show the colours you can pick (VIP)"
         ]
       ]
     },
@@ -77,6 +89,53 @@
         [
           "/mybase",
           "What you have saved, how long ago, and how many placements are left."
+        ]
+      ]
+    },
+    {
+      "id": "backpack",
+      "title": "Your backpack",
+      "blurb": "More than a bag. What is in it counts as if it were in your inventory when you craft, build, repair or reload — you do not have to take anything out first.",
+      "cmds": [
+        [
+          "/backpack",
+          "Open your backpack (/bp works too)."
+        ],
+        [
+          "Pages",
+          "Each page can be named — type over the Page N label — and given a type: Food, Ammo, Medical, Building and so on. Gather, Deposit and Combine send things to the page that matches first."
+        ],
+        [
+          "Sort",
+          "Put the page in order. The C beside it sorts by category instead, so food sits with food."
+        ],
+        [
+          "Search",
+          "Type to filter the page down to what you are looking for."
+        ],
+        [
+          "Gather",
+          "Picked-up items go straight to the backpack. Off, All, or only things you already have some of."
+        ],
+        [
+          "Deposit",
+          "Move things from your inventory into the backpack, into the pages they belong on."
+        ],
+        [
+          "Craft",
+          "Craft using your inventory and backpack together. It pulls what it needs and starts the craft."
+        ],
+        [
+          "Trash",
+          "Click, confirm, then anything you drag out is destroyed. Stays on until you close the backpack."
+        ],
+        [
+          "/backpack untrash",
+          "Changed your mind. Brings back the last 20 things you trashed."
+        ],
+        [
+          "Food keeps",
+          "Food does not spoil in your backpack. Put the meat in the bag and it waits for you."
         ]
       ]
     },
@@ -358,43 +417,43 @@
       "cmds": [
         [
           "/claim",
-          "Look at a horse and take ownership (also /hclaim)"
+          "Look at a horse and take ownership (also /hclaim) (VIP)"
         ],
         [
           "/hunclaim",
-          "Look at your horse and let it go"
+          "Look at your horse and let it go (VIP)"
         ],
         [
           "/claim foal",
-          "Hold a Foal Token (or look at its crate): the foal appears in front of you. Also /breed foal."
+          "Hold a Foal Token (or look at its crate): the foal appears in front of you. Also /breed foal (VIP)"
         ],
         [
           "/breed",
-          "Help"
+          "Help (VIP)"
         ],
         [
           "/breed select",
-          "Look at a horse you've claimed and select it. Do it twice, for two of your horses."
+          "Look at a horse you've claimed and select it. Do it twice, for two of your horses (VIP)"
         ],
         [
           "/breed start",
-          "Start breeding the selected pair (they must be close together)"
+          "Start breeding the selected pair (they must be close together) (VIP)"
         ],
         [
           "/breed status",
-          "Who's breeding, time left, foals, predicted genes"
+          "Who's breeding, time left, foals, predicted genes (VIP)"
         ],
         [
           "/breed info",
-          "Look at a horse: its owner and genes"
+          "Look at a horse: its owner and genes (VIP)"
         ],
         [
           "/breed clear",
-          "Forget your selection"
+          "Forget your selection (VIP)"
         ],
         [
           "/breed cancel",
-          "Stop the active breeding"
+          "Stop the active breeding (VIP)"
         ]
       ]
     },
@@ -405,87 +464,87 @@
       "cmds": [
         [
           "/lm",
-          "Open the livestock window: your herd and settings"
+          "Open the livestock window: your herd and settings (VIP)"
         ],
         [
           "/lm help",
-          "Your guard turrets and any strikes against you"
+          "Your guard turrets and any strikes against you (VIP)"
         ],
         [
           "/lm family",
-          "Look at an animal: parents, siblings, offspring"
+          "Look at an animal: parents, siblings, offspring (VIP)"
         ],
         [
           "/lm limit",
-          "Your herd size and limit"
+          "Your herd size and limit (VIP)"
         ],
         [
           "/lm limit mine <number>",
-          "Choose your own herd size, up to the cap"
+          "Choose your own herd size, up to the cap (VIP)"
         ],
         [
           "/lm show",
-          "30-second overlay of your turrets and protected zones"
+          "30-second overlay of your turrets and protected zones (VIP)"
         ],
         [
           "/lm strikes",
-          "Who has strikes against this base (stand in your base)"
+          "Who has strikes against this base (stand in your base) (VIP)"
         ],
         [
           "/lm log [player]",
-          "The last 10 things that happened to your herd"
+          "The last 10 things that happened to your herd (VIP)"
         ],
         [
           "/lm wanted",
-          "Everyone who's hurt your herd, ranked"
+          "Everyone who's hurt your herd, ranked (VIP)"
         ],
         [
           "/lm pardon <player>",
-          "Forgive someone; your turrets leave them alone"
+          "Forgive someone; your turrets leave them alone (VIP)"
         ],
         [
           "/lm carry",
-          "Pick up the calf or lamb you're looking at"
+          "Pick up the calf or lamb you're looking at (VIP)"
         ],
         [
           "/lm place [number]",
-          "Put it down where you're looking"
+          "Put it down where you're looking (VIP)"
         ],
         [
           "/lm young keep",
-          "Look at a calf or lamb: it never grows up. /lm young release [all] lets it grow"
+          "Look at a calf or lamb: it never grows up. /lm young release [all] lets it grow (VIP)"
         ],
         [
           "/lm ageless keep",
-          "Look at an adult: it stops aging, so it won't die of old age (adults live about 72 hours otherwise)"
+          "Look at an adult: it stops aging, so it won't die of old age (adults live about 72 hours otherwise) (VIP)"
         ],
         [
           "/lm ageless keep herd",
-          "Every adult in your herd stops aging at once, up to your ageless limit"
+          "Every adult in your herd stops aging at once, up to your ageless limit (VIP)"
         ],
         [
           "/lm ageless",
-          "Your ageless animals and how many you can have"
+          "Your ageless animals and how many you can have (VIP)"
         ],
         [
           "/lm ageless release [all]",
-          "Let it (or all of yours) age normally again"
+          "Let it (or all of yours) age normally again (VIP)"
         ],
         [
           "/rodeo",
-          "Look at an adult bull (or a sheep, for mutton busting) and climb on. Lean with A and D. Last 8 seconds."
+          "Look at an adult bull (or a sheep, for mutton busting) and climb on. Lean with A and D. Last 8 seconds (VIP)"
         ],
         [
           "/rodeo top [sheep]",
-          "The leaderboard"
+          "The leaderboard (VIP)"
         ],
         [
           "/rodeo stats",
-          "Your own record"
+          "Your own record (VIP)"
         ],
         [
           "/rodeo unstick",
-          "If you're stuck sliding after a throw"
+          "If you're stuck sliding after a throw (VIP)"
         ]
       ]
     },
@@ -509,6 +568,26 @@
         [
           "My Vehicles: Pickup",
           "Stand near it to pack it back into your inventory (empty it first)"
+        ],
+        [
+          "/plate",
+          "Put a licence plate on the vehicle you are looking at. Grimwood issues the number."
+        ],
+        [
+          "/plate vip",
+          "A VIP plate instead, if you have the tier."
+        ],
+        [
+          "/plate police",
+          "A police plate instead, if you have the tier."
+        ],
+        [
+          "/plate custom Moon 1",
+          "Ask for your own wording. Up to 10 characters, letters, numbers and spaces. It is not instant — the plate is made up and fitted later, usually within a few hours."
+        ],
+        [
+          "/unplate",
+          "Take the plate off again."
         ]
       ]
     },
@@ -572,8 +651,8 @@
           "Talk back to your roaster (also /roast back)"
         ],
         [
-          "/roast hire",
-          "Send a heckler to whoever last killed you"
+          "/roast hire <player>",
+          "Send a heckler after anyone online, for 100 scrap (VIP)"
         ]
       ]
     },
