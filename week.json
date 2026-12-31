@@ -1,7 +1,37 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "page": "https://celestialmisfits.com/week",
   "weeks": [
+    {
+      "id": "2026-12-30",
+      "dates": "Dec 30 – Jan 5, 2027",
+      "title": "Artwork on the sides of your vehicle, and you can change it yourself",
+      "headline": "Trucks can wear a painted panel down each side. Several players already have their own, and anyone with the permission can now switch theirs with a command instead of asking an admin.",
+      "sections": [
+        {
+          "name": "New",
+          "items": [
+            [
+              "Liveries",
+              "/livery shows the artwork on offer. /livery <name> puts it on the vehicle you are looking at or sitting in, and /livery off takes it back off. 90 seconds between changes."
+            ],
+            [
+              "It stays on",
+              "Your choice is remembered. Every time you bring that vehicle out it comes out wearing it, and nobody else's vehicle changes."
+            ]
+          ]
+        },
+        {
+          "name": "Better",
+          "items": [
+            [
+              "New artwork",
+              "DirtyLittleHalo, Cricket and ApeNbake all have new panels, drawn for them. The old ones have not been thrown away."
+            ]
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-23",
       "dates": "Dec 23 – 29, 2026",
