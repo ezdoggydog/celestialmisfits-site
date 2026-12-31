@@ -27,6 +27,14 @@
             [
               "New artwork",
               "DirtyLittleHalo, Cricket and ApeNbake all have new panels, drawn for them. The old ones have not been thrown away."
+            ],
+            [
+              "Custom vehicles stop rotting",
+              "The custom vehicles — the ones that are not stock Rust — no longer decay. Any of them, anywhere, for as long as you leave it there. Park it outside a base over the holiday and it will be in one piece when you get back."
+            ],
+            [
+              "Walk away from a plane crash",
+              "Put a custom plane into the ground and you get up and walk away from it. The plane is still wrecked, and helicopters are not covered — a copter coming down still kills whoever is aboard, so keep flying those the careful way."
             ]
           ]
         }
